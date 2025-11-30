@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8" />
+<title>ELLIES!!!</title>
+
+<style>
+    body {
+        margin: 0;
+        height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        background: #000;
+        overflow: hidden;
+    }
+
+    h1 {
+        font-size: 6rem;
+        font-family: Arial, Helvetica, sans-serif;
+        font-weight: bold;
+        animation: rainbow 2s linear infinite, move 3s ease-in-out infinite alternate;
+    }
+
+    @keyframes rainbow {
+        0%   { color: red; }
+        20%  { color: orange; }
+        40%  { color: yellow; }
+        60%  { color: lime; }
+        80%  { color: cyan; }
+        100% { color: magenta; }
+    }
+
+    @keyframes move {
+        0%   { transform: translateX(-100px); }
+        100% { transform: translateX(100px); }
+    }
+</style>
+
+</head>
+<body>
+
+<h1>ELLIES!!!</h1>
+
+</body>
+</html>
